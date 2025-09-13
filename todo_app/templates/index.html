@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Futuristic Todo App 🚀</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <a class="logout" href="{{ url_for('logout') }}">Logout</a>
+    <h1>🚀 Futuristic Todo List</h1>
+
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Add a futuristic task..." autocomplete="off" />
+      <button type="submit">Add ✨</button>
+    </form>
+
+    <ul id="tasksList"></ul>
+  </div>
+
+  <div id="toast"></div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
